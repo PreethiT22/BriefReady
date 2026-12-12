@@ -1,0 +1,494 @@
+{
+  "id": "gym-app",
+  "text": "Create a mobile app for our gym members, ASAP. It should be user-friendly and have class booking. Members should get reminders before their class.",
+  "beforeSummary": {
+    "confirmed": 3,
+    "unclear": 2,
+    "missing": 1,
+    "needs_review": 1
+  },
+  "result": {
+    "projectType": "mobile_app",
+    "requirements": [
+      {
+        "name": "Mobile app for gym members",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "mobile app for our gym members",
+        "span": {
+          "start": 9,
+          "end": 39
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Class booking",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "class booking",
+        "span": {
+          "start": 83,
+          "end": 96
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Class reminders",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "Members should get reminders before their class",
+        "span": {
+          "start": 98,
+          "end": 145
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Delivery deadline",
+        "category": "general",
+        "reason": "No date is given.",
+        "proposedStatus": "unclear",
+        "status": "unclear",
+        "evidence": "ASAP",
+        "span": {
+          "start": 41,
+          "end": 45
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Ease of use",
+        "category": "general",
+        "reason": "No measure of what counts as friendly.",
+        "proposedStatus": "unclear",
+        "status": "unclear",
+        "evidence": "user-friendly",
+        "span": {
+          "start": 60,
+          "end": 73
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Membership payments",
+        "category": "general",
+        "reason": "Suggested by the AI.",
+        "proposedStatus": "confirmed",
+        "status": "needs_review",
+        "evidence": null,
+        "claimedEvidence": "pay for memberships in the app",
+        "span": null,
+        "relatedSpan": null,
+        "matchType": "none",
+        "flags": [
+          "evidence_not_verified"
+        ]
+      },
+      {
+        "name": "Target platforms",
+        "category": "general",
+        "reason": "Android, iOS or both is not stated.",
+        "proposedStatus": "missing",
+        "status": "missing",
+        "evidence": null,
+        "span": null,
+        "matchType": "none",
+        "flags": []
+      }
+    ],
+    "vagueTerms": [
+      {
+        "term": "ASAP",
+        "kind": "timeline",
+        "span": {
+          "start": 41,
+          "end": 45
+        },
+        "options": [
+          "Within 1 week",
+          "Within 2 weeks",
+          "Within 1 month",
+          "A specific date (please give it)"
+        ]
+      },
+      {
+        "term": "user-friendly",
+        "kind": "quality",
+        "span": {
+          "start": 60,
+          "end": 73
+        },
+        "options": [
+          "Works well on mobile and desktop",
+          "Tested with a few real users before launch",
+          "Other (please describe)"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "platforms",
+        "label": "Target platforms",
+        "priority": 1,
+        "question": "Which platforms: Android, iOS or both?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "accounts",
+        "label": "User accounts and login",
+        "priority": 2,
+        "question": "Do users need to sign in? If so, how?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "backend",
+        "label": "Backend and APIs",
+        "priority": 1,
+        "question": "Is there an existing backend or API, or should one be built?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "notifications",
+        "label": "Notifications and offline use",
+        "priority": 3,
+        "question": "Are push notifications or offline use needed?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "stores",
+        "label": "Store publishing",
+        "priority": 2,
+        "question": "Who publishes the app to the Play Store or App Store?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "timeline",
+        "label": "Deadline or delivery date",
+        "priority": 1,
+        "question": "What is the deadline, and are there any milestones before it?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "budget",
+        "label": "Budget",
+        "priority": 1,
+        "question": "What is the budget for this project?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "design",
+        "label": "Design references and style",
+        "priority": 2,
+        "question": "Do you have design references, brand colours or a logo I should follow?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "content",
+        "label": "Content and asset ownership",
+        "priority": 2,
+        "question": "Who will provide the text, images and logo, and by when?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "hosting",
+        "label": "Hosting and domain",
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "done",
+        "label": "Definition of done",
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "revisions",
+        "label": "Revision rounds",
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "maintenance",
+        "label": "Support after launch",
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "tech",
+        "label": "Technology preferences",
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "status": "absent",
+        "span": null
+      }
+    ],
+    "openItems": [
+      {
+        "source": "unclear",
+        "topic": "timeline",
+        "label": "Delivery deadline",
+        "quote": "ASAP",
+        "priority": 1,
+        "question": "You wrote \"ASAP\". What is the deadline (a date, or a number of days or weeks)?",
+        "options": [
+          "Within 1 week",
+          "Within 2 weeks",
+          "Within 1 month",
+          "A specific date (please give it)"
+        ]
+      },
+      {
+        "source": "gap",
+        "topic": "platforms",
+        "label": "Target platforms",
+        "quote": null,
+        "priority": 1,
+        "question": "Which platforms: Android, iOS or both?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "backend",
+        "label": "Backend and APIs",
+        "quote": null,
+        "priority": 1,
+        "question": "Is there an existing backend or API, or should one be built?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "budget",
+        "label": "Budget",
+        "quote": null,
+        "priority": 1,
+        "question": "What is the budget for this project?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "accounts",
+        "label": "User accounts and login",
+        "quote": null,
+        "priority": 2,
+        "question": "Do users need to sign in? If so, how?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "stores",
+        "label": "Store publishing",
+        "quote": null,
+        "priority": 2,
+        "question": "Who publishes the app to the Play Store or App Store?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "design",
+        "label": "Design references and style",
+        "quote": null,
+        "priority": 2,
+        "question": "Do you have design references, brand colours or a logo I should follow?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "content",
+        "label": "Content and asset ownership",
+        "quote": null,
+        "priority": 2,
+        "question": "Who will provide the text, images and logo, and by when?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "hosting",
+        "label": "Hosting and domain",
+        "quote": null,
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "done",
+        "label": "Definition of done",
+        "quote": null,
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "options": []
+      },
+      {
+        "source": "unclear",
+        "topic": "quality",
+        "label": "Ease of use",
+        "quote": "user-friendly",
+        "priority": 3,
+        "question": "You wrote \"user-friendly\". How will we know it meets that?",
+        "options": [
+          "Works well on mobile and desktop",
+          "Tested with a few real users before launch",
+          "Other (please describe)"
+        ]
+      },
+      {
+        "source": "gap",
+        "topic": "notifications",
+        "label": "Notifications and offline use",
+        "quote": null,
+        "priority": 3,
+        "question": "Are push notifications or offline use needed?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "revisions",
+        "label": "Revision rounds",
+        "quote": null,
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "maintenance",
+        "label": "Support after launch",
+        "quote": null,
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "tech",
+        "label": "Technology preferences",
+        "quote": null,
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "options": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "topic": "timeline",
+        "priority": 1,
+        "source": "unclear",
+        "text": "You wrote \"ASAP\". What is the deadline (a date, or a number of days or weeks)?",
+        "options": [
+          "Within 1 week",
+          "Within 2 weeks",
+          "Within 1 month",
+          "A specific date (please give it)"
+        ],
+        "about": "Delivery deadline"
+      },
+      {
+        "id": "q2",
+        "topic": "platforms",
+        "priority": 1,
+        "source": "gap",
+        "text": "Which platforms: Android, iOS or both?",
+        "options": [],
+        "about": "Target platforms"
+      },
+      {
+        "id": "q3",
+        "topic": "backend",
+        "priority": 1,
+        "source": "gap",
+        "text": "Is there an existing backend or API, or should one be built?",
+        "options": [],
+        "about": "Backend and APIs"
+      },
+      {
+        "id": "q4",
+        "topic": "budget",
+        "priority": 1,
+        "source": "gap",
+        "text": "What is the budget for this project?",
+        "options": [],
+        "about": "Budget"
+      },
+      {
+        "id": "q5",
+        "topic": "accounts",
+        "priority": 2,
+        "source": "gap",
+        "text": "Do users need to sign in? If so, how?",
+        "options": [],
+        "about": "User accounts and login"
+      },
+      {
+        "id": "q6",
+        "topic": "stores",
+        "priority": 2,
+        "source": "gap",
+        "text": "Who publishes the app to the Play Store or App Store?",
+        "options": [],
+        "about": "Store publishing"
+      },
+      {
+        "id": "q7",
+        "topic": "design",
+        "priority": 2,
+        "source": "gap",
+        "text": "Do you have design references, brand colours or a logo I should follow?",
+        "options": [],
+        "about": "Design references and style"
+      },
+      {
+        "id": "q8",
+        "topic": "content",
+        "priority": 2,
+        "source": "gap",
+        "text": "Who will provide the text, images and logo, and by when?",
+        "options": [],
+        "about": "Content and asset ownership"
+      }
+    ],
+    "moreQuestions": 7,
+    "outputs": {
+      "brief": "# Project brief (draft)\n\n## Confirmed requirements (stated by the client)\n- Mobile app for gym members - client wrote: \"mobile app for our gym members\"\n- Class booking - client wrote: \"class booking\"\n- Class reminders - client wrote: \"Members should get reminders before their class\"\n\n## Unclear (client must define)\n- Delivery deadline - client wrote: \"ASAP\" - To be confirmed\n- Ease of use - client wrote: \"user-friendly\" - To be confirmed\n\n## Not yet decided\n- Target platforms: To be confirmed\n- Backend and APIs: To be confirmed\n- Budget: To be confirmed\n- User accounts and login: To be confirmed\n- Store publishing: To be confirmed\n- Design references and style: To be confirmed\n- Content and asset ownership: To be confirmed\n- Hosting and domain: To be confirmed\n- Definition of done: To be confirmed\n- Notifications and offline use: To be confirmed\n- Revision rounds: To be confirmed\n- Support after launch: To be confirmed\n- Technology preferences: To be confirmed\n\n_Draft for review. Nothing marked \"To be confirmed\" has been agreed with the client._",
+      "checklist": "# Deliverables checklist\n\n## Confirmed deliverables\n- [ ] Mobile app for gym members (client wrote: \"mobile app for our gym members\")\n- [ ] Class booking (client wrote: \"class booking\")\n- [ ] Class reminders (client wrote: \"Members should get reminders before their class\")\n\n## To confirm with the client before starting\n- [ ] Delivery deadline: To be confirmed (client wrote: \"ASAP\")\n- [ ] Target platforms: To be confirmed\n- [ ] Backend and APIs: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] User accounts and login: To be confirmed\n- [ ] Store publishing: To be confirmed\n- [ ] Design references and style: To be confirmed\n- [ ] Content and asset ownership: To be confirmed\n- [ ] Hosting and domain: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Ease of use: To be confirmed (client wrote: \"user-friendly\")\n- [ ] Notifications and offline use: To be confirmed\n- [ ] Revision rounds: To be confirmed\n- [ ] Support after launch: To be confirmed\n- [ ] Technology preferences: To be confirmed",
+      "questions": "1. You wrote \"ASAP\". What is the deadline (a date, or a number of days or weeks)?\n   Options: Within 1 week / Within 2 weeks / Within 1 month / A specific date (please give it)\n2. Which platforms: Android, iOS or both?\n3. Is there an existing backend or API, or should one be built?\n4. What is the budget for this project?\n5. Do users need to sign in? If so, how?\n6. Who publishes the app to the Play Store or App Store?\n7. Do you have design references, brand colours or a logo I should follow?\n8. Who will provide the text, images and logo, and by when?"
+    },
+    "summary": {
+      "confirmed": 3,
+      "unclear": 2,
+      "missing": 1,
+      "needs_review": 1
+    }
+  },
+  "replies": [],
+  "changelog": [],
+  "scripted": true
+}

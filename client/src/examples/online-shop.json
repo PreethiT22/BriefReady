@@ -1,0 +1,551 @@
+{
+  "id": "online-shop",
+  "text": "Build a modern e-commerce website quickly. Users should be able to browse products and purchase them.",
+  "beforeSummary": {
+    "confirmed": 3,
+    "unclear": 2,
+    "missing": 1,
+    "needs_review": 0
+  },
+  "result": {
+    "projectType": "ecommerce",
+    "requirements": [
+      {
+        "name": "E-commerce website",
+        "category": "general",
+        "reason": "The client states the type of site.",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "e-commerce website",
+        "span": {
+          "start": 15,
+          "end": 33
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "original"
+      },
+      {
+        "name": "Product browsing",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "Users should be able to browse products",
+        "span": {
+          "start": 43,
+          "end": 82
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "original"
+      },
+      {
+        "name": "Purchase capability",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "purchase them",
+        "span": {
+          "start": 87,
+          "end": 100
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "original"
+      },
+      {
+        "name": "Design expectations",
+        "category": "general",
+        "reason": "Answered by the client in their reply.",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "green and white brand colours",
+        "span": {
+          "start": 43,
+          "end": 72
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "client_reply",
+        "replyRound": 1,
+        "topic": "design",
+        "supersedes": {
+          "status": "unclear",
+          "evidence": "modern"
+        }
+      },
+      {
+        "name": "Delivery deadline",
+        "category": "general",
+        "reason": "Answered by the client in their reply.",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "by 20 January 2027",
+        "span": {
+          "start": 15,
+          "end": 33
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "client_reply",
+        "replyRound": 1,
+        "topic": "timeline",
+        "supersedes": {
+          "status": "unclear",
+          "evidence": "quickly"
+        }
+      },
+      {
+        "name": "Payment method",
+        "category": "general",
+        "reason": "Answered by the client in their reply.",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "Stripe and UPI",
+        "span": {
+          "start": 91,
+          "end": 105
+        },
+        "matchType": "exact",
+        "flags": [],
+        "source": "client_reply",
+        "replyRound": 1,
+        "topic": "payments",
+        "supersedes": {
+          "status": "missing",
+          "evidence": null
+        }
+      }
+    ],
+    "vagueTerms": [
+      {
+        "term": "modern",
+        "kind": "design",
+        "span": {
+          "start": 8,
+          "end": 14
+        },
+        "options": [
+          "Minimal and clean",
+          "Bold and colourful",
+          "Matches an existing brand or reference site",
+          "Other (please describe)"
+        ]
+      },
+      {
+        "term": "quickly",
+        "kind": "timeline",
+        "span": {
+          "start": 34,
+          "end": 41
+        },
+        "options": [
+          "Within 1 week",
+          "Within 2 weeks",
+          "Within 1 month",
+          "A specific date (please give it)"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "catalogue",
+        "label": "Product catalogue",
+        "priority": 1,
+        "question": "How many products are there, and what details does each product have?",
+        "status": "mentioned",
+        "span": {
+          "start": 74,
+          "end": 82
+        }
+      },
+      {
+        "id": "checkout",
+        "label": "Cart and checkout",
+        "priority": 2,
+        "question": "What should the cart and checkout process include?",
+        "status": "mentioned",
+        "span": {
+          "start": 87,
+          "end": 95
+        }
+      },
+      {
+        "id": "payments",
+        "label": "Payment methods",
+        "priority": 1,
+        "question": "Which payment methods should be supported?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "shipping",
+        "label": "Shipping and delivery",
+        "priority": 2,
+        "question": "How will shipping and delivery work (regions, charges)?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "inventory",
+        "label": "Inventory and order management",
+        "priority": 2,
+        "question": "Do you need stock tracking and an admin area to manage orders?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "accounts",
+        "label": "Customer accounts",
+        "priority": 2,
+        "question": "Do customers need accounts, or can they check out as guests?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "returns",
+        "label": "Taxes, returns and refunds",
+        "priority": 3,
+        "question": "What are the tax, returns and refund rules?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "timeline",
+        "label": "Deadline or delivery date",
+        "priority": 1,
+        "question": "What is the deadline, and are there any milestones before it?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "budget",
+        "label": "Budget",
+        "priority": 1,
+        "question": "What is the budget for this project?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "design",
+        "label": "Design references and style",
+        "priority": 2,
+        "question": "Do you have design references, brand colours or a logo I should follow?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "content",
+        "label": "Content and asset ownership",
+        "priority": 2,
+        "question": "Who will provide the text, images and logo, and by when?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "hosting",
+        "label": "Hosting and domain",
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "done",
+        "label": "Definition of done",
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "revisions",
+        "label": "Revision rounds",
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "maintenance",
+        "label": "Support after launch",
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "tech",
+        "label": "Technology preferences",
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "status": "absent",
+        "span": null
+      }
+    ],
+    "openItems": [
+      {
+        "source": "gap",
+        "topic": "budget",
+        "label": "Budget",
+        "quote": null,
+        "priority": 1,
+        "question": "What is the budget for this project?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "shipping",
+        "label": "Shipping and delivery",
+        "quote": null,
+        "priority": 2,
+        "question": "How will shipping and delivery work (regions, charges)?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "inventory",
+        "label": "Inventory and order management",
+        "quote": null,
+        "priority": 2,
+        "question": "Do you need stock tracking and an admin area to manage orders?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "accounts",
+        "label": "Customer accounts",
+        "quote": null,
+        "priority": 2,
+        "question": "Do customers need accounts, or can they check out as guests?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "content",
+        "label": "Content and asset ownership",
+        "quote": null,
+        "priority": 2,
+        "question": "Who will provide the text, images and logo, and by when?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "hosting",
+        "label": "Hosting and domain",
+        "quote": null,
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "done",
+        "label": "Definition of done",
+        "quote": null,
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "returns",
+        "label": "Taxes, returns and refunds",
+        "quote": null,
+        "priority": 3,
+        "question": "What are the tax, returns and refund rules?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "revisions",
+        "label": "Revision rounds",
+        "quote": null,
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "maintenance",
+        "label": "Support after launch",
+        "quote": null,
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "tech",
+        "label": "Technology preferences",
+        "quote": null,
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "options": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "topic": "budget",
+        "priority": 1,
+        "source": "gap",
+        "text": "What is the budget for this project?",
+        "options": [],
+        "about": "Budget"
+      },
+      {
+        "id": "q2",
+        "topic": "shipping",
+        "priority": 2,
+        "source": "gap",
+        "text": "How will shipping and delivery work (regions, charges)?",
+        "options": [],
+        "about": "Shipping and delivery"
+      },
+      {
+        "id": "q3",
+        "topic": "inventory",
+        "priority": 2,
+        "source": "gap",
+        "text": "Do you need stock tracking and an admin area to manage orders?",
+        "options": [],
+        "about": "Inventory and order management"
+      },
+      {
+        "id": "q4",
+        "topic": "accounts",
+        "priority": 2,
+        "source": "gap",
+        "text": "Do customers need accounts, or can they check out as guests?",
+        "options": [],
+        "about": "Customer accounts"
+      },
+      {
+        "id": "q5",
+        "topic": "content",
+        "priority": 2,
+        "source": "gap",
+        "text": "Who will provide the text, images and logo, and by when?",
+        "options": [],
+        "about": "Content and asset ownership"
+      },
+      {
+        "id": "q6",
+        "topic": "hosting",
+        "priority": 2,
+        "source": "gap",
+        "text": "Who arranges hosting and the domain name?",
+        "options": [],
+        "about": "Hosting and domain"
+      },
+      {
+        "id": "q7",
+        "topic": "done",
+        "priority": 2,
+        "source": "gap",
+        "text": "How will we agree that the work is finished (acceptance criteria)?",
+        "options": [],
+        "about": "Definition of done"
+      },
+      {
+        "id": "q8",
+        "topic": "returns",
+        "priority": 3,
+        "source": "gap",
+        "text": "What are the tax, returns and refund rules?",
+        "options": [],
+        "about": "Taxes, returns and refunds"
+      }
+    ],
+    "moreQuestions": 3,
+    "outputs": {
+      "brief": "# Project brief (draft)\n\n## Confirmed requirements (stated by the client)\n- E-commerce website - client wrote: \"e-commerce website\"\n- Product browsing - client wrote: \"Users should be able to browse products\"\n- Purchase capability - client wrote: \"purchase them\"\n- Design expectations - client replied: \"green and white brand colours\"\n- Delivery deadline - client replied: \"by 20 January 2027\"\n- Payment method - client replied: \"Stripe and UPI\"\n\n## Unclear (client must define)\n- None.\n\n## Not yet decided\n- Budget: To be confirmed\n- Shipping and delivery: To be confirmed\n- Inventory and order management: To be confirmed\n- Customer accounts: To be confirmed\n- Content and asset ownership: To be confirmed\n- Hosting and domain: To be confirmed\n- Definition of done: To be confirmed\n- Taxes, returns and refunds: To be confirmed\n- Revision rounds: To be confirmed\n- Support after launch: To be confirmed\n- Technology preferences: To be confirmed\n\n_Draft for review. Nothing marked \"To be confirmed\" has been agreed with the client._",
+      "checklist": "# Deliverables checklist\n\n## Confirmed deliverables\n- [ ] E-commerce website (client wrote: \"e-commerce website\")\n- [ ] Product browsing (client wrote: \"Users should be able to browse products\")\n- [ ] Purchase capability (client wrote: \"purchase them\")\n- [ ] Design expectations (client replied: \"green and white brand colours\")\n- [ ] Delivery deadline (client replied: \"by 20 January 2027\")\n- [ ] Payment method (client replied: \"Stripe and UPI\")\n\n## To confirm with the client before starting\n- [ ] Budget: To be confirmed\n- [ ] Shipping and delivery: To be confirmed\n- [ ] Inventory and order management: To be confirmed\n- [ ] Customer accounts: To be confirmed\n- [ ] Content and asset ownership: To be confirmed\n- [ ] Hosting and domain: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Taxes, returns and refunds: To be confirmed\n- [ ] Revision rounds: To be confirmed\n- [ ] Support after launch: To be confirmed\n- [ ] Technology preferences: To be confirmed",
+      "questions": "1. What is the budget for this project?\n2. How will shipping and delivery work (regions, charges)?\n3. Do you need stock tracking and an admin area to manage orders?\n4. Do customers need accounts, or can they check out as guests?\n5. Who will provide the text, images and logo, and by when?\n6. Who arranges hosting and the domain name?\n7. How will we agree that the work is finished (acceptance criteria)?\n8. What are the tax, returns and refund rules?"
+    },
+    "summary": {
+      "confirmed": 6,
+      "unclear": 0,
+      "missing": 0,
+      "needs_review": 0
+    },
+    "round": 1,
+    "changelog": [
+      {
+        "type": "resolved",
+        "topic": "timeline",
+        "label": "Delivery deadline",
+        "before": "unclear",
+        "beforeEvidence": "quickly",
+        "after": "confirmed",
+        "evidence": "by 20 January 2027",
+        "round": 1,
+        "at": "2026-12-12T05:45:18.562Z"
+      },
+      {
+        "type": "resolved",
+        "topic": "design",
+        "label": "Design expectations",
+        "before": "unclear",
+        "beforeEvidence": "modern",
+        "after": "confirmed",
+        "evidence": "green and white brand colours",
+        "round": 1,
+        "at": "2026-12-12T05:45:18.562Z"
+      },
+      {
+        "type": "resolved",
+        "topic": "payments",
+        "label": "Payment method",
+        "before": "missing",
+        "beforeEvidence": null,
+        "after": "confirmed",
+        "evidence": "Stripe and UPI",
+        "round": 1,
+        "at": "2026-12-12T05:45:18.562Z"
+      }
+    ]
+  },
+  "replies": [
+    "Please deliver by 20 January 2027. Use our green and white brand colours. Payments through Stripe and UPI."
+  ],
+  "changelog": [
+    {
+      "type": "resolved",
+      "topic": "timeline",
+      "label": "Delivery deadline",
+      "before": "unclear",
+      "beforeEvidence": "quickly",
+      "after": "confirmed",
+      "evidence": "by 20 January 2027",
+      "round": 1,
+      "at": "2026-12-12T05:45:18.562Z"
+    },
+    {
+      "type": "resolved",
+      "topic": "design",
+      "label": "Design expectations",
+      "before": "unclear",
+      "beforeEvidence": "modern",
+      "after": "confirmed",
+      "evidence": "green and white brand colours",
+      "round": 1,
+      "at": "2026-12-12T05:45:18.562Z"
+    },
+    {
+      "type": "resolved",
+      "topic": "payments",
+      "label": "Payment method",
+      "before": "missing",
+      "beforeEvidence": null,
+      "after": "confirmed",
+      "evidence": "Stripe and UPI",
+      "round": 1,
+      "at": "2026-12-12T05:45:18.562Z"
+    }
+  ],
+  "scripted": true
+}

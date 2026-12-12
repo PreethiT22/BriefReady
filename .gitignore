@@ -1,0 +1,6 @@
+node_modules/
+.env
+client/dist/
+server/eval/report.md
+*.log
+START_HERE.txt

@@ -1,0 +1,20 @@
+{
+  "_note": "FORMAT DEMO ONLY. These three examples and their labels were written as a template. Replace them with 15 to 20 of YOUR OWN requests, label them yourself, and save as eval/samples.json. Every labelled phrase must appear in the text exactly.",
+  "samples": [
+    {
+      "id": "ecommerce-modern",
+      "text": "Build a modern e-commerce website quickly. Users should be able to browse products and purchase them.",
+      "expected": { "confirmed": ["Users should be able to browse products", "purchase them"], "unclear": ["modern", "quickly"] }
+    },
+    {
+      "id": "bakery-site",
+      "text": "We need a simple website for our bakery with Home, Menu and Contact pages. Please finish by 15 January 2027. We will send the photos and logo.",
+      "expected": { "confirmed": ["Home, Menu and Contact pages", "by 15 January 2027", "We will send the photos and logo"], "unclear": ["simple"] }
+    },
+    {
+      "id": "gym-app",
+      "text": "Create a mobile app for our gym members, ASAP. It should be user-friendly and have class booking.",
+      "expected": { "confirmed": ["class booking"], "unclear": ["ASAP", "user-friendly"] }
+    }
+  ]
+}
