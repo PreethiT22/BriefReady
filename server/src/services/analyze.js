@@ -1,10 +1,11 @@
 import { ModelOutput } from '../schemas.js';
 import { SYSTEM_PROMPT } from '../prompt.js';
 import { callLLM } from './llm.js';
-import { verifyRequirement, summarize, STOPWORDS } from './validator.js';
-import { detectVague, isVagueOnly } from './vague.js';
+import { verifyRequirement, summarize } from './validator.js';
+import { detectVague } from './vague.js';
+import { applyEvidenceRules } from './guards.js';
 import { detectGaps, normalizeProjectType } from './gaps.js';
-import { buildOpenItems, buildQuestions, buildBrief, buildChecklist } from './generators.js';
+import { buildOpenItems, buildQuestions, buildBrief, buildChecklist, questionLimit } from './generators.js';
 
 export class AnalysisError extends Error {}
 
@@ -35,17 +36,11 @@ export async function analyze(text, { llm = callLLM } = {}) {
 
   const requirements = parsed.requirements
     .map((r) => verifyRequirement(r, text))
-    .map((r) => {
-      // A "confirmed" item whose only evidence is vague wording cannot be confirmed.
-      if (r.status === 'confirmed' && r.evidence && isVagueOnly(r.evidence, STOPWORDS)) {
-        return { ...r, status: 'unclear', flags: [...r.flags, 'vague_evidence'] };
-      }
-      return r;
-    });
+    .map(applyEvidenceRules); // vague-only or undecided evidence cannot stay Confirmed
 
   const gaps = detectGaps(projectType, text, requirements, vague);
   const openItems = buildOpenItems({ requirements, vague, gaps, projectType });
-  const { questions, moreQuestions, text: questionsText } = buildQuestions(openItems);
+  const { questions, moreQuestions, text: questionsText } = buildQuestions(openItems, questionLimit(requirements.filter((r) => r.status === 'confirmed').length));
 
   return {
     projectType,

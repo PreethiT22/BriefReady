@@ -6,10 +6,11 @@
 import { MergeOutput } from '../schemas.js';
 import { MERGE_PROMPT } from '../prompt.js';
 import { callLLM } from './llm.js';
-import { verifyRequirement, summarize, STOPWORDS } from './validator.js';
-import { detectVague, isVagueOnly } from './vague.js';
+import { verifyRequirement, summarize } from './validator.js';
+import { detectVague } from './vague.js';
+import { applyEvidenceRules, isWeakAnswer } from './guards.js';
 import { detectGaps, normalizeProjectType, checklistFor, topicFor } from './gaps.js';
-import { buildOpenItems, buildQuestions, buildBrief, buildChecklist } from './generators.js';
+import { buildOpenItems, buildQuestions, buildBrief, buildChecklist, questionLimit } from './generators.js';
 import { AnalysisError } from './analyze.js';
 
 const stripFences = (raw) => raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
@@ -28,9 +29,7 @@ function rebuildState(stored, text, replies, checklist) {
     if (sourceText === undefined) {
       return { ...verifyRequirement({ ...base, evidence: null }, ''), ...keep, claimedEvidence: s.evidence ?? undefined };
     }
-    let r = { ...verifyRequirement(base, sourceText), ...keep };
-    if (r.status === 'confirmed' && r.evidence && isVagueOnly(r.evidence, STOPWORDS)) r = { ...r, status: 'unclear', flags: [...r.flags, 'vague_evidence'] };
-    return r;
+    return applyEvidenceRules({ ...verifyRequirement(base, sourceText), ...keep });
   });
 }
 
@@ -46,7 +45,7 @@ function recompute({ text, projectType, requirements, checklist, partials }) {
   const resolved = resolvedTopicsOf(requirements, checklist);
   const openItems = buildOpenItems({ requirements: requirements.filter((r) => r.source !== 'client_reply' || r.status !== 'confirmed'), vague, gaps, projectType, resolvedTopics: resolved })
     .map((o) => (partials[o.topic] ? { ...o, partialAnswer: partials[o.topic] } : o));
-  const { questions, moreQuestions, text: questionsText } = buildQuestions(openItems);
+  const { questions, moreQuestions, text: questionsText } = buildQuestions(openItems, questionLimit(requirements.filter((r) => r.status === 'confirmed').length));
   return {
     openItems, questions, moreQuestions, gaps,
     outputs: { brief: buildBrief({ requirements, openItems }), checklist: buildChecklist({ requirements, openItems }), questions: questionsText },
@@ -90,7 +89,7 @@ export async function merge(input, { llm = callLLM, now = () => new Date() } = {
       changelog.push({ type: 'unverified_answer', topic: a.topic, label: open.label, claimedEvidence: a.evidence, note: 'The quote was not found in the reply, so the item stays open.', at });
       continue;
     }
-    if (a.outcome === 'partial' || isVagueOnly(v.evidence, STOPWORDS)) {
+    if (a.outcome === 'partial' || isWeakAnswer(v.evidence)) {
       partials[a.topic] = { evidence: v.evidence, round };
       changelog.push({ type: 'partial_answer', topic: a.topic, label: open.label, evidence: v.evidence, round, note: 'Still vague or incomplete, so the item stays open.', at });
       continue;
@@ -121,7 +120,7 @@ export async function merge(input, { llm = callLLM, now = () => new Date() } = {
     }
     if (requirements.some((r) => r.status === 'confirmed' && r.name.toLowerCase() === add.name.toLowerCase())) continue;
     let status = v.status;
-    if (status === 'confirmed' && isVagueOnly(v.evidence, STOPWORDS)) status = 'unclear';
+    if (status === 'confirmed' && isWeakAnswer(v.evidence)) status = 'unclear';
     const topic = topicFor(add.name, checklist) || 'ai:' + add.name.toLowerCase();
     requirements = [...requirements, { ...v, status, source: 'client_reply', replyRound: round, topic, supersedes: { status: 'absent', evidence: null } }];
     changelog.push({ type: 'added', label: add.name, after: status, evidence: v.evidence, round, at });

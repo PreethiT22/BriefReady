@@ -15,7 +15,9 @@ Rules:
 5. Keep names short (2 to 6 words). Keep "reason" to one sentence.
 6. "category" is a short label such as design, content, features, timeline, budget, hosting, responsibilities, technical.
 7. "projectType" is one of: website, ecommerce, mobile_app, web_app, other.
-8. Return ONLY valid JSON with this shape and nothing else:
+8. A statement that something is undecided, unknown or left open is NOT a confirmed requirement. Examples: "we haven't decided on the database", "not sure yet", "maybe a blog", "up to you". Use "unclear" with that statement as evidence.
+9. Do not create items for background facts, such as what kind of business the client runs, who their customers are, or the client's name, unless the same sentence states something that must be built, delivered or done.
+10. Return ONLY valid JSON with this shape and nothing else:
 {"projectType": "...", "requirements": [{"name": "...", "category": "...", "status": "confirmed|unclear|missing", "evidence": "exact quote" or null, "reason": "..."}]}
 
 Example request: Build a modern e-commerce website quickly. Users should be able to browse products and purchase them.
@@ -42,6 +44,7 @@ Rules:
 1. Quotes must be copied character for character from the reply. Do not paraphrase or merge separate phrases.
 2. Never infer an answer the client did not give. If unsure, use "partial" or "unanswered".
 3. Do not treat silence as agreement, and do not invent exclusions.
-4. Keep "summary" to one short sentence.
-5. Return ONLY valid JSON in this shape and nothing else:
+4. An answer like "we haven't decided", "not sure" or "maybe" is "partial", never "answered".
+5. Keep "summary" to one short sentence.
+6. Return ONLY valid JSON in this shape and nothing else:
 {"answers":[{"topic":"...","outcome":"answered|partial|unanswered","evidence":"exact quote" or null,"summary":"..."}],"additions":[{"name":"...","status":"confirmed|unclear","evidence":"exact quote","reason":"..."}]}`;

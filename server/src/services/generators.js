@@ -63,6 +63,13 @@ export function buildOpenItems({ requirements, vague, gaps, projectType, resolve
   return unique.sort((a, b) => a.priority - b.priority || SOURCE_ORDER[a.source] - SOURCE_ORDER[b.source]);
 }
 
+// When most of a request is already confirmed there is less to ask, so the list stays short.
+export function questionLimit(confirmedCount) {
+  if (confirmedCount >= 8) return 4;
+  if (confirmedCount >= 4) return 6;
+  return 8;
+}
+
 export function buildQuestions(openItems, limit = 8) {
   const all = openItems.map((o, i) => ({
     id: 'q' + (i + 1), topic: o.topic, priority: o.priority, source: o.source,
