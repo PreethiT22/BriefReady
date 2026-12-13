@@ -4,7 +4,10 @@ import { rangesFromReply } from '../lib/highlight.js';
 
 function describe(c) {
   switch (c.type) {
-    case 'resolved': return { head: c.label, tag: 'Unclear to Confirmed', tone: 'ok', body: 'Client replied: “' + c.evidence + '”' };
+    case 'resolved': {
+      const was = { unclear: 'Unclear', missing: 'Missing', absent: 'Not mentioned' }[c.before] || 'Open';
+      return { head: c.label, tag: was + ' to Confirmed', tone: 'ok', body: 'Client replied: “' + c.evidence + '”' };
+    }
     case 'partial_answer': return { head: c.label, tag: 'Still open', tone: 'warn', body: 'The client said “' + c.evidence + '”, which is not specific enough to confirm.' };
     case 'unverified_answer': return { head: c.label, tag: 'Not used', tone: 'bad', body: 'The AI quoted words that are not in the reply, so nothing changed.' };
     case 'added': return { head: c.label, tag: c.after === 'confirmed' ? 'New and confirmed' : 'New and unclear', tone: 'ok', body: 'Client replied: “' + c.evidence + '”' };
