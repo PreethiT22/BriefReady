@@ -1,0 +1,10 @@
+BriefReady: COMPLETE PROJECT (all features)
+
+You have the right version if the top level of this folder shows:
+  client/  server/  README.md  package.json  .gitignore  START_HERE.txt
+
+Quick check: server/src/services/ must contain  mask.js  support.js  links.js  merge.js
+Then:  cd server, npm install, npm test   ->   116 tests pass
+
+IMPORTANT: extract this zip into a NEW EMPTY folder. Do not extract it over an older BriefReady folder.
+Read README.md for running, evaluating and deploying.

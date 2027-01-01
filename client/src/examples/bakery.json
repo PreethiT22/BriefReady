@@ -1,0 +1,415 @@
+{
+  "id": "bakery",
+  "text": "We need a simple website for our bakery with Home, Menu and Contact pages. The menu should list our cakes with prices. Please finish by 15 January 2027. We will send the photos and logo.",
+  "beforeSummary": {
+    "confirmed": 4,
+    "unclear": 1,
+    "missing": 2,
+    "needs_review": 0
+  },
+  "result": {
+    "projectType": "website",
+    "requirements": [
+      {
+        "name": "Pages",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "Home, Menu and Contact pages",
+        "span": {
+          "start": 45,
+          "end": 73
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Menu with prices",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "The menu should list our cakes with prices",
+        "span": {
+          "start": 75,
+          "end": 117
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Delivery date",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "by 15 January 2027",
+        "span": {
+          "start": 133,
+          "end": 151
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Photos and logo from the client",
+        "category": "general",
+        "reason": "r",
+        "proposedStatus": "confirmed",
+        "status": "confirmed",
+        "evidence": "We will send the photos and logo",
+        "span": {
+          "start": 153,
+          "end": 185
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Overall style",
+        "category": "general",
+        "reason": "'Simple' can mean few pages or a plain design.",
+        "proposedStatus": "unclear",
+        "status": "unclear",
+        "evidence": "simple",
+        "span": {
+          "start": 10,
+          "end": 16
+        },
+        "matchType": "exact",
+        "flags": []
+      },
+      {
+        "name": "Hosting and domain",
+        "category": "general",
+        "reason": "Not mentioned.",
+        "proposedStatus": "missing",
+        "status": "missing",
+        "evidence": null,
+        "span": null,
+        "matchType": "none",
+        "flags": []
+      },
+      {
+        "name": "Budget",
+        "category": "general",
+        "reason": "Not mentioned.",
+        "proposedStatus": "missing",
+        "status": "missing",
+        "evidence": null,
+        "span": null,
+        "matchType": "none",
+        "flags": []
+      }
+    ],
+    "vagueTerms": [
+      {
+        "term": "simple",
+        "kind": "design",
+        "span": {
+          "start": 10,
+          "end": 16
+        },
+        "options": [
+          "Few pages and features (please list them)",
+          "Standard layout with basic styling",
+          "Other (please describe)"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "pages",
+        "label": "Pages and sections",
+        "priority": 1,
+        "question": "Which pages are needed (for example Home, About, Contact)?",
+        "status": "partial",
+        "span": {
+          "start": 45,
+          "end": 49
+        }
+      },
+      {
+        "id": "responsive",
+        "label": "Device and browser support",
+        "priority": 3,
+        "question": "Which devices and browsers must it support?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "cms",
+        "label": "Content editing",
+        "priority": 3,
+        "question": "Do you need to edit the content yourself (an admin panel)?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "timeline",
+        "label": "Deadline or delivery date",
+        "priority": 1,
+        "question": "What is the deadline, and are there any milestones before it?",
+        "status": "mentioned",
+        "span": {
+          "start": 133,
+          "end": 137
+        }
+      },
+      {
+        "id": "budget",
+        "label": "Budget",
+        "priority": 1,
+        "question": "What is the budget for this project?",
+        "status": "mentioned",
+        "span": {
+          "start": 111,
+          "end": 116
+        }
+      },
+      {
+        "id": "design",
+        "label": "Design references and style",
+        "priority": 2,
+        "question": "Do you have design references, brand colours or a logo I should follow?",
+        "status": "mentioned",
+        "span": {
+          "start": 181,
+          "end": 185
+        }
+      },
+      {
+        "id": "content",
+        "label": "Content and asset ownership",
+        "priority": 2,
+        "question": "Who will provide the text, images and logo, and by when?",
+        "status": "mentioned",
+        "span": {
+          "start": 170,
+          "end": 176
+        }
+      },
+      {
+        "id": "hosting",
+        "label": "Hosting and domain",
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "done",
+        "label": "Definition of done",
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "revisions",
+        "label": "Revision rounds",
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "maintenance",
+        "label": "Support after launch",
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "status": "absent",
+        "span": null
+      },
+      {
+        "id": "tech",
+        "label": "Technology preferences",
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "status": "absent",
+        "span": null
+      }
+    ],
+    "openItems": [
+      {
+        "source": "unclear",
+        "topic": "design",
+        "label": "Overall style",
+        "quote": "simple",
+        "priority": 2,
+        "question": "You described the design as \"simple\". What should that look like?",
+        "options": [
+          "Few pages and features (please list them)",
+          "Standard layout with basic styling",
+          "Other (please describe)"
+        ]
+      },
+      {
+        "source": "gap",
+        "topic": "hosting",
+        "label": "Hosting and domain",
+        "quote": null,
+        "priority": 2,
+        "question": "Who arranges hosting and the domain name?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "done",
+        "label": "Definition of done",
+        "quote": null,
+        "priority": 2,
+        "question": "How will we agree that the work is finished (acceptance criteria)?",
+        "options": []
+      },
+      {
+        "source": "ai",
+        "topic": "budget",
+        "label": "Budget",
+        "quote": null,
+        "priority": 2,
+        "question": "Please confirm: Budget.",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "responsive",
+        "label": "Device and browser support",
+        "quote": null,
+        "priority": 3,
+        "question": "Which devices and browsers must it support?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "cms",
+        "label": "Content editing",
+        "quote": null,
+        "priority": 3,
+        "question": "Do you need to edit the content yourself (an admin panel)?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "revisions",
+        "label": "Revision rounds",
+        "quote": null,
+        "priority": 3,
+        "question": "How many rounds of revisions are included?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "maintenance",
+        "label": "Support after launch",
+        "quote": null,
+        "priority": 3,
+        "question": "Is support or maintenance expected after launch?",
+        "options": []
+      },
+      {
+        "source": "gap",
+        "topic": "tech",
+        "label": "Technology preferences",
+        "quote": null,
+        "priority": 3,
+        "question": "Are there technology or platform preferences (for example WordPress, Shopify, React)?",
+        "options": []
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "topic": "design",
+        "priority": 2,
+        "source": "unclear",
+        "text": "You described the design as \"simple\". What should that look like?",
+        "options": [
+          "Few pages and features (please list them)",
+          "Standard layout with basic styling",
+          "Other (please describe)"
+        ],
+        "about": "Overall style"
+      },
+      {
+        "id": "q2",
+        "topic": "hosting",
+        "priority": 2,
+        "source": "gap",
+        "text": "Who arranges hosting and the domain name?",
+        "options": [],
+        "about": "Hosting and domain"
+      },
+      {
+        "id": "q3",
+        "topic": "done",
+        "priority": 2,
+        "source": "gap",
+        "text": "How will we agree that the work is finished (acceptance criteria)?",
+        "options": [],
+        "about": "Definition of done"
+      },
+      {
+        "id": "q4",
+        "topic": "budget",
+        "priority": 2,
+        "source": "ai",
+        "text": "Please confirm: Budget.",
+        "options": [],
+        "about": "Budget"
+      },
+      {
+        "id": "q5",
+        "topic": "responsive",
+        "priority": 3,
+        "source": "gap",
+        "text": "Which devices and browsers must it support?",
+        "options": [],
+        "about": "Device and browser support"
+      },
+      {
+        "id": "q6",
+        "topic": "cms",
+        "priority": 3,
+        "source": "gap",
+        "text": "Do you need to edit the content yourself (an admin panel)?",
+        "options": [],
+        "about": "Content editing"
+      },
+      {
+        "id": "q7",
+        "topic": "revisions",
+        "priority": 3,
+        "source": "gap",
+        "text": "How many rounds of revisions are included?",
+        "options": [],
+        "about": "Revision rounds"
+      },
+      {
+        "id": "q8",
+        "topic": "maintenance",
+        "priority": 3,
+        "source": "gap",
+        "text": "Is support or maintenance expected after launch?",
+        "options": [],
+        "about": "Support after launch"
+      }
+    ],
+    "moreQuestions": 1,
+    "outputs": {
+      "brief": "# Project brief (draft)\n\n## Confirmed requirements (stated by the client)\n- Pages - client wrote: \"Home, Menu and Contact pages\"\n- Menu with prices - client wrote: \"The menu should list our cakes with prices\"\n- Delivery date - client wrote: \"by 15 January 2027\"\n- Photos and logo from the client - client wrote: \"We will send the photos and logo\"\n\n## Unclear (client must define)\n- Overall style - client wrote: \"simple\" - To be confirmed\n\n## Not yet decided\n- Hosting and domain: To be confirmed\n- Definition of done: To be confirmed\n- Budget: To be confirmed\n- Device and browser support: To be confirmed\n- Content editing: To be confirmed\n- Revision rounds: To be confirmed\n- Support after launch: To be confirmed\n- Technology preferences: To be confirmed\n\n_Draft for review. Nothing marked \"To be confirmed\" has been agreed with the client._",
+      "checklist": "# Deliverables checklist\n\n## Confirmed deliverables\n- [ ] Pages (client wrote: \"Home, Menu and Contact pages\")\n- [ ] Menu with prices (client wrote: \"The menu should list our cakes with prices\")\n- [ ] Delivery date (client wrote: \"by 15 January 2027\")\n- [ ] Photos and logo from the client (client wrote: \"We will send the photos and logo\")\n\n## To confirm with the client before starting\n- [ ] Overall style: To be confirmed (client wrote: \"simple\")\n- [ ] Hosting and domain: To be confirmed\n- [ ] Definition of done: To be confirmed\n- [ ] Budget: To be confirmed\n- [ ] Device and browser support: To be confirmed\n- [ ] Content editing: To be confirmed\n- [ ] Revision rounds: To be confirmed\n- [ ] Support after launch: To be confirmed\n- [ ] Technology preferences: To be confirmed",
+      "questions": "1. You described the design as \"simple\". What should that look like?\n   Options: Few pages and features (please list them) / Standard layout with basic styling / Other (please describe)\n2. Who arranges hosting and the domain name?\n3. How will we agree that the work is finished (acceptance criteria)?\n4. Please confirm: Budget.\n5. Which devices and browsers must it support?\n6. Do you need to edit the content yourself (an admin panel)?\n7. How many rounds of revisions are included?\n8. Is support or maintenance expected after launch?"
+    },
+    "summary": {
+      "confirmed": 4,
+      "unclear": 1,
+      "missing": 2,
+      "needs_review": 0
+    }
+  },
+  "replies": [],
+  "changelog": [],
+  "scripted": true
+}
