@@ -3,3 +3,4 @@ node_modules/
 client/dist/
 server/eval/report.md
 *.log
+START_HERE.txt
